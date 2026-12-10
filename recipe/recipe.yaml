@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: aenum
-  version: 3.1.17
+  version: "3.1.18"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/aenum/aenum-${{ version }}.tar.gz
-  sha256: a969a4516b194895de72c875ece355f17c0d272146f7fda346ef74f93cf4d5ba
+  sha256: e02e12ea6606b5ff0a92a872933f4c22e9c0f51a43c436e97ae0eca3ee51c2c5
 
 build:
   number: 0
